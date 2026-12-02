@@ -37,7 +37,11 @@
     "scripts": {
         "build": "rimraf ./dist && tsc -p tsconfig.build.json",
         "typecheck": "tsc --noEmit",
-        "test": "vitest run"
+        "test": "vitest run",
+        "lint": "oxlint src test --tsconfig=tsconfig.json --type-aware",
+        "lint:fix": "oxlint src test --tsconfig=tsconfig.json --type-aware --fix",
+        "format": "oxfmt . --write",
+        "format:check": "oxfmt . --check"
     },
     "publishConfig": {
         "access": "public"
@@ -47,8 +51,12 @@
         "got-scraping": "^4.2.2"
     },
     "devDependencies": {
+        "@apify/oxlint-config": "^0.4.1",
         "@apify/tsconfig": "^0.2.0",
         "@types/node": "^24.19.4",
+        "oxfmt": "^0.81.0",
+        "oxlint": "^1.96.0",
+        "oxlint-tsgolint": "^7.0.2009",
         "rimraf": "^6.1.4",
         "typescript": "^7.0.2",
         "vitest": "^5.1.2"
