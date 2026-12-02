@@ -1,0 +1,57 @@
+{
+    "name": "@crawlee/got-scraping-client",
+    "version": "4.0.0",
+    "description": "Crawlee HTTP client based on got-scraping.",
+    "engines": {
+        "node": ">=22.13.0"
+    },
+    "type": "module",
+    "exports": {
+        ".": "./dist/index.js",
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist"
+    ],
+    "keywords": [
+        "apify",
+        "crawlee",
+        "got-scraping",
+        "http-client",
+        "scraper"
+    ],
+    "author": {
+        "name": "Apify",
+        "email": "support@apify.com",
+        "url": "https://apify.com"
+    },
+    "license": "Apache-2.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/apify/crawlee-got-scraping-client"
+    },
+    "bugs": {
+        "url": "https://github.com/apify/crawlee-got-scraping-client/issues"
+    },
+    "homepage": "https://github.com/apify/crawlee-got-scraping-client",
+    "scripts": {
+        "build": "rimraf ./dist && tsc -p tsconfig.build.json",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "dependencies": {
+        "@crawlee/http-client": "^4.0.0-rc.3",
+        "got-scraping": "^4.2.2"
+    },
+    "devDependencies": {
+        "@apify/tsconfig": "^0.2.0",
+        "@types/node": "^24.19.4",
+        "rimraf": "^6.1.4",
+        "typescript": "^7.0.2",
+        "vitest": "^5.1.2"
+    },
+    "packageManager": "pnpm@12.25.1"
+}
