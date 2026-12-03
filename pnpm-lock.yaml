@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@crawlee/http-client':
-        specifier: ^4.0.0-rc.3
-        version: 4.0.0-rc.3
+        specifier: ^4.0.0
+        version: 4.0.0
       got-scraping:
         specifier: ^4.2.2
         version: 4.2.2
@@ -230,13 +230,13 @@ packages:
   '@apify/tsconfig@0.2.0':
     resolution: {integrity: sha512-0i6rF+hgXw6mQXhENYNTnP+Yo4WY38d698k/pk4rIpdCx/sSuEprR2N5WdtMaN628vCB+aZjff0jPN2EnQYtjQ==}
 
-  '@crawlee/http-client@4.0.0-rc.3':
-    resolution: {integrity: sha512-UJQ0uRvFum8ojZnwcJBHjxFknuQuKFZceyzdMAWGONcPjKdIY67GTCFyKOaBkUdYozWUe7lscpU3u8vlkaydCg==}
-    engines: {node: '>=22.13.0'}
+  '@crawlee/http-client@4.0.0':
+    resolution: {integrity: sha512-IOOgvGQXQK9tnxATP+1PYxdJFPgNUkPqWbtaIEAV432y/y5ZkkMiw7hDZacIv2hpuC1Vpsl4fuMYh8ni+StbSA==}
+    engines: {node: '>=22.15.0'}
 
-  '@crawlee/types@4.0.0-rc.3':
-    resolution: {integrity: sha512-1VWnFa4JV/gwxPplxJDF8YW6HLuVr/FCUrYQNy8oyNZwq9VvlidIX6IXJsxtir7PszStQ5DP74rhae9T2tDK2Q==}
-    engines: {node: '>=22.13.0'}
+  '@crawlee/types@4.0.0':
+    resolution: {integrity: sha512-R/av8Fv9CuYmrLU2hNmVj3MSkZ+xXVVzEsgSPGBzjprytvk1Cuw6hL34AuKMlh8BnhxhaFXQRvwPI3+bQ/zu2A==}
+    engines: {node: '>=22.15.0'}
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
@@ -1316,12 +1316,12 @@ snapshots:
 
   '@apify/tsconfig@0.2.0': {}
 
-  '@crawlee/http-client@4.0.0-rc.3':
+  '@crawlee/http-client@4.0.0':
     dependencies:
-      '@crawlee/types': 4.0.0-rc.3
+      '@crawlee/types': 4.0.0
       tough-cookie: 6.1.0
 
-  '@crawlee/types@4.0.0-rc.3':
+  '@crawlee/types@4.0.0':
     dependencies:
       tslib: 2.9.1
 
