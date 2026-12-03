@@ -57,6 +57,7 @@ jobs:
         steps:
             - uses: actions/checkout@v7.0.1
               with:
+                  token: ${{ secrets.APIFY_SERVICE_ACCOUNT_GITHUB_TOKEN }}
                   fetch-depth: 0
 
             - uses: actions/setup-node@v7.1.0
@@ -84,7 +85,7 @@ jobs:
               with:
                   message: 'chore(release): ${{ needs.release_metadata.outputs.version_number }} [skip ci]'
                   add: package.json CHANGELOG.md
-                  github-token: ${{ github.token }}
+                  github-token: ${{ secrets.APIFY_SERVICE_ACCOUNT_GITHUB_TOKEN }}
 
             - name: Publish to npm
               run: pnpm publish --tag latest --no-git-checks
