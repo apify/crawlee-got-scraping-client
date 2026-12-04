@@ -37,7 +37,7 @@ jobs:
             changelog: ${{ steps.release_metadata.outputs.changelog }}
             release_notes: ${{ steps.release_metadata.outputs.release_notes }}
         steps:
-            - uses: apify/actions/git-cliff-release@v1.10.0
+            - uses: apify/actions/git-cliff-release@v1.11.0
               id: release_metadata
               with:
                   release_type: ${{ inputs.release_type }}
@@ -60,13 +60,13 @@ jobs:
                   token: ${{ secrets.APIFY_SERVICE_ACCOUNT_GITHUB_TOKEN }}
                   fetch-depth: 0
 
-            - uses: actions/setup-node@v7.1.0
+            - uses: actions/setup-node@v7.2.0
               with:
                   node-version: 26
                   registry-url: 'https://registry.npmjs.org/'
                   package-manager-cache: false
 
-            - uses: apify/actions/pnpm-install@v1.10.0
+            - uses: apify/actions/pnpm-install@v1.11.0
 
             - name: Build, typecheck, test & lint
               run: pnpm build && pnpm typecheck && pnpm test && pnpm lint && pnpm format:check
@@ -81,7 +81,7 @@ jobs:
 
             - name: Commit the version and changelog
               id: commit
-              uses: apify/actions/signed-commit@v1.10.0
+              uses: apify/actions/signed-commit@v1.11.0
               with:
                   message: 'chore(release): ${{ needs.release_metadata.outputs.version_number }} [skip ci]'
                   add: package.json CHANGELOG.md
