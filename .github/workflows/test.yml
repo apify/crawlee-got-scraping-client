@@ -27,7 +27,7 @@ jobs:
                   node-version: ${{ matrix.node-version }}
                   package-manager-cache: false
 
-            - uses: apify/actions/pnpm-install@v1.11.0
+            - uses: apify/actions/pnpm-install@v1.15.0
 
             - run: pnpm build
             - run: pnpm typecheck
